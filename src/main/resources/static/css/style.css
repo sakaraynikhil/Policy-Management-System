@@ -1,0 +1,6 @@
+body {
+    background: linear-gradient(135deg, #eef2ff 0%, #f8fafc 100%);
+    min-height: 100vh;
+}
+.navbar-brand { font-weight: 700; }
+.card { border: none; border-radius: 1rem; box-shadow: 0 8px 24px rgba(30, 41, 59, 0.08); }

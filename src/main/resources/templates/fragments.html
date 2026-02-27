@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<body>
+<nav th:fragment="homeNav" class="navbar navbar-expand-lg navbar-dark bg-dark mb-4">
+    <div class="container">
+        <a class="navbar-brand" th:href="@{/}">Policy Management System</a>
+        <div class="navbar-nav ms-auto">
+            <a class="nav-link" th:href="@{/user/register}">User Sign In</a>
+            <a class="nav-link" th:href="@{/user/login}">User Login</a>
+            <a class="nav-link" th:href="@{/employee/login}">Employee Sign In</a>
+            <a class="nav-link" th:href="@{/employee/login}">Employee Login</a>
+        </div>
+    </div>
+</nav>
+</body>
+</html>
